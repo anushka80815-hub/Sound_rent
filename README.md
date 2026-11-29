@@ -1,0 +1,1 @@
+SoundRent is an online music equipment rental platform where users can explore and rent instruments like guitars, keyboards, drums, microphones, and speakers. It offers an affordable and convenient way for musicians, students, and performers to access quality equipment without purchasing it.
