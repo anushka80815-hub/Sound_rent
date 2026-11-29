@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusicRent | Instrument & Audio Rentals</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Music<span>Rent.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#equipment">Equipment</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart (<span id="cartCount">0</span>)
+                </a>
+                <a href="#equipment" class="nav-button">Rent Now</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">YOUR MUSIC. YOUR SOUND. YOUR STAGE.</p>
+
+            <h1>
+                Make Your Music<br>
+                <span>Come Alive.</span>
+            </h1>
+
+            <p class="hero-description">
+                Rent premium musical instruments and professional
+                audio studio equipment at affordable prices.
+                Everything you need to create amazing music.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#equipment" class="primary-btn">Explore Equipment</a>
+                <a href="#about" class="secondary-btn">Learn More</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=900"
+                 alt="Professional music studio">
+        </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats">
+        <div>
+            <h2>500+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div>
+            <h2>100+</h2>
+            <p>Rental Products</p>
+        </div>
+
+        <div>
+            <h2>50+</h2>
+            <p>Music Brands</p>
+        </div>
+
+        <div>
+            <h2>24/7</h2>
+            <p>Online Support</p>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+        <div class="section-heading">
+            <p class="small-heading">EXPLORE OUR COLLECTION</p>
+            <h2>Browse By <span>Category</span></h2>
+            <p>Find the perfect equipment for your musical journey.</p>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card" data-filter="instruments">
+                <div class="category-icon">🎸</div>
+                <h3>Musical Instruments</h3>
+                <p>Guitars, keyboards, drums and more.</p>
+                <a href="#equipment" class="category-link">Explore →</a>
+            </div>
+
+            <div class="category-card" data-filter="audio">
+                <div class="category-icon">🎧</div>
+                <h3>Audio Equipment</h3>
+                <p>Microphones, speakers and mixers.</p>
+                <a href="#equipment" class="category-link">Explore →</a>
+            </div>
+
+            <div class="category-card" data-filter="studio">
+                <div class="category-icon">🎙️</div>
+                <h3>Studio Equipment</h3>
+                <p>Studio monitors and recording gear.</p>
+                <a href="#equipment" class="category-link">Explore →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EQUIPMENT SECTION -->
+    <section class="section equipment-section" id="equipment">
+
+        <div class="section-heading">
+            <p class="small-heading">OUR RENTAL COLLECTION</p>
+            <h2>Featured <span>Equipment</span></h2>
+            <p>Choose your favourite equipment and start creating.</p>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-container">
+            <input type="text" id="searchInput"
+                   placeholder="Search instruments or equipment...">
+            <button id="searchButton">Search</button>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="instruments">Instruments</button>
+            <button class="filter-btn" data-filter="audio">Audio</button>
+            <button class="filter-btn" data-filter="studio">Studio</button>
+        </div>
+
+        <!-- PRODUCT CARDS -->
+        <div class="product-container" id="productContainer">
+
+            <div class="product-card" data-category="instruments">
+                <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600"
+                     alt="Acoustic Guitar">
+
+                <div class="product-info">
+                    <span class="product-category">Instrument</span>
+                    <h3>Acoustic Guitar</h3>
+                    <p>Perfect for beginners and professionals.</p>
+
+                    <div class="price">
+                        ₹300 <small>/ day</small>
+                    </div>
+                     <!-- Selling Price -->
+                    <div class="buy-price">
+                         Buy for ₹4,999
+                    </div>
+                    <button class="rent-btn" data-product="Acoustic Guitar">
+                        Rent Now
+                    </button>
+                    <button class="add-cart-btn" data-product="Acoustic Guitar" data-price="4999">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="instruments">
+                <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=600"
+                     alt="Keyboard">
+
+                <div class="product-info">
+                    <span class="product-category">Instrument</span>
+                    <h3>Digital Keyboard</h3>
+                    <p>Create beautiful melodies with ease.</p>
+                    <div class="price">
+                        ₹500 <small>/ day</small>
+                    </div>
+                     <!-- Selling Price -->
+                    <div class="buy-price">
+                         Buy for ₹7,999
+                    </div>
+                    <button class="rent-btn" data-product="Digital Keyboard">
+                        Rent Now
+                    </button>
+                    <button class="add-cart-btn"
+                            data-product="Digital Keyboard"
+                            data-price="7999">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="instruments">
+                <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?w=600"
+                     alt="Drum Kit">
+
+                <div class="product-info">
+                    <span class="product-category">Instrument</span>
+                    <h3>Professional Drum Kit</h3>
+                    <p>Make powerful beats and rhythms.</p>
+                    <div class="price">
+                        ₹800 <small>/ day</small></div>
+                    <!-- Selling Price -->
+                    <div class="buy-price">
+                         Buy for ₹12,999
+                    </div>
+                    <button class="rent-btn" data-product="Professional Drum Kit">
+                        Rent Now
+                    </button>
+                    <button class="add-cart-btn" data-product="Professional Drum Kit" data-price="12999">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="audio">
+                <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600"
+                     alt="Studio Microphone">
+
+                <div class="product-info">
+                    <span class="product-category">Audio</span>
+                    <h3>Studio Microphone</h3>
+                    <p>Capture clear and professional sound.</p>
+                    <div class="price">₹250 <small>/ day</small></div>
+                    <!-- Selling Price -->
+                    <div class="buy-price">
+                         Buy for ₹10,999
+                    </div>
+                    <button class="rent-btn" data-product="Studio Microphone">
+                        Rent Now
+                    </button>
+                    <button class="add-cart-btn"
+                            data-product="Studio Microphone"
+                            data-price="10999">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="audio">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                    alt="Studio Headphones">
+
+                <div class="product-info">
+                    <span class="product-category">Audio</span>
+                    <h3>Studio Headphones</h3>
+                    <p>Enjoy detailed and accurate audio.</p>
+                    <div class="price">₹150 <small>/ day</small></div>
+                    <!-- Selling Price -->
+                    <div class="buy-price">
+                         Buy for ₹6,999
+                    </div>
+                    <button class="rent-btn" data-product="Studio Headphones">
+                        Rent Now
+                    </button>
+                    <button class="add-cart-btn"
+                            data-product="Studio Headphones"
+                            data-price="6999">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="studio">
+                <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600"
+                     alt="Audio Mixing Console">
+
+                <div class="product-info">
+                    <span class="product-category">Studio</span>
+                    <h3>Audio Mixing Console</h3>
+                    <p>Control your studio sound professionally.</p>
+                    <div class="price">₹700 <small>/ day</small></div>
+                    <!-- Selling Price -->
+                    <div class="buy-price">
+                         Buy for ₹14,999
+                    </div>
+                    <button class="rent-btn" data-product="Audio Mixing Console">
+                        Rent Now
+                    </button>
+                    <button class="add-cart-btn"
+                            data-product="Audio Mixing Console"
+                            data-price="14999">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="no-results" id="noResults">
+            No equipment found. Try another search.
+        </p>
+
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why-section" id="about">
+
+        <div class="section-heading">
+            <p class="small-heading">WHY MUSICRENT?</p>
+            <h2>Why Choose <span>Us?</span></h2>
+        </div>
+
+        <div class="features-container">
+
+            <div class="feature-card">
+                <div class="feature-icon">🎵</div>
+                <h3>Quality Equipment</h3>
+                <p>Well-maintained musical instruments and studio equipment.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Affordable Pricing</h3>
+                <p>Flexible rental options at reasonable prices.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>Easy Rental Process</h3>
+                <p>Simple equipment selection and rental enquiries.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎧</div>
+                <h3>Customer Support</h3>
+                <p>Friendly assistance to help you choose the right equipment.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+            <p class="small-heading">GET IN TOUCH</p>
+            <h2>Contact <span>Us</span></h2>
+            <p>Have questions? Send us a message.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+
+            <input type="text" id="contactName"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="contactEmail"
+                   placeholder="Your Email" required>
+
+            <textarea id="contactMessage"
+                      placeholder="Your Message" rows="5" required></textarea>
+
+            <button type="submit" class="primary-btn">Send Message</button>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <a href="#" class="logo">Music<span>Rent.</span></a>
+
+            <p>Your music journey starts here.</p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#equipment">Equipment</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 MusicRent. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+<script src="js/script.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | MusicRent</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="cart-header">
+        <h1>Checkout</h1>
+        <a href="cart.html">Back to Cart</a>
+    </header>
+
+    <main class="checkout-container">
+
+        <section class="checkout-box">
+            <h2>Order Details</h2>
+
+            <div id="checkoutItems"></div>
+
+            <hr>
+
+            <h3>Total Amount: <span id="checkoutTotal">₹0</span></h3>
+
+            <button id="placeOrderBtn" class="checkout-btn">
+                Place Order
+            </button>
+
+            <div id="confirmation" style="display:none;">
+                <h2>🎉 Order Placed Successfully!</h2>
+                <p>Thank you for choosing MusicRent.</p>
+                <p>Your order has been confirmed.</p>
+                <a href="index.html">Return to Home</a>
+            </div>
+
+        </section>
+
+    </main>
+
+<script src="js/checkout.js"></script>
+</body>
+</html>
